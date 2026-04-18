@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.md
+!JavaScript/
+!JavaScript/**
+!TypeScript/
+!TypeScript/**
+
+.env
+.env.*
+*.log
